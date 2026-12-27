@@ -1,0 +1,11 @@
+package com.example.factorycare.enums;
+
+public enum NotificationType {
+	BREAKDOWN_REPORTED,
+	CRITICAL_BREAKDOWN,
+	TASK_ASSIGNED,
+	TASK_UPDATED,
+	PREVENTIVE_UPCOMING,
+	PREVENTIVE_OVERDUE,
+	SYSTEM
+}
